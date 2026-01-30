@@ -1,0 +1,31 @@
+{
+    "architecture": "MobileNetV2 + Dense Layer",
+    "optimization": "Optimized for CPU",
+    "input_shape": [
+        128,
+        128,
+        3
+    ],
+    "num_classes": 4,
+    "classes": [
+        "glioma",
+        "meningioma",
+        "notumor",
+        "pituitary"
+    ],
+    "total_params": 2586948,
+    "trainable_params": 328964,
+    "epochs_trained": 20,
+    "best_epoch": 17,
+    "best_val_accuracy": 0.8971154093742371,
+    "best_val_loss": 0.3648757338523865,
+    "test_accuracy": 0.8894140124320984,
+    "test_loss": 0.34567469358444214,
+    "training_time_minutes": 16.23086581627528,
+    "learning_rate": 0.001,
+    "batch_size": 16,
+    "image_size": [
+        128,
+        128
+    ]
+}

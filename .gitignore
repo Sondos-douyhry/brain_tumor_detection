@@ -1,0 +1,22 @@
+# Environnement virtuel
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Dossiers temporaires / build
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

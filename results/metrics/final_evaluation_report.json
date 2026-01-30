@@ -1,0 +1,48 @@
+{
+    "model": "MobileNetV2 (optimized for CPU)",
+    "image_size": [
+        128,
+        128
+    ],
+    "test_set_size": 1058,
+    "test_accuracy": 0.8733459115028381,
+    "test_loss": 0.3892308473587036,
+    "predictions": {
+        "correct": 924,
+        "errors": 134,
+        "accuracy_percentage": 87.33459357277883
+    },
+    "per_class_metrics": {
+        "glioma": {
+            "precision": 0.925764192139738,
+            "recall": 0.8688524590163934,
+            "f1-score": 0.8964059196617337,
+            "support": 244
+        },
+        "meningioma": {
+            "precision": 0.8702702702702703,
+            "recall": 0.6491935483870968,
+            "f1-score": 0.74364896073903,
+            "support": 248
+        },
+        "notumor": {
+            "precision": 0.9536423841059603,
+            "recall": 0.9568106312292359,
+            "f1-score": 0.9552238805970149,
+            "support": 301
+        },
+        "pituitary": {
+            "precision": 0.7690058479532164,
+            "recall": 0.9924528301886792,
+            "f1-score": 0.8665568369028006,
+            "support": 265
+        }
+    },
+    "auc_scores": {
+        "glioma": 0.9896685060619487,
+        "meningioma": 0.9494872560732777,
+        "notumor": 0.9951943543538273,
+        "pituitary": 0.9903733136643746,
+        "micro_average": 0.9786019858896063
+    }
+}

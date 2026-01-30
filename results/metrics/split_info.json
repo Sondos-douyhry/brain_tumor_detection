@@ -1,0 +1,20 @@
+{
+    "train": {
+        "glioma": 1134,
+        "meningioma": 1151,
+        "notumor": 1399,
+        "pituitary": 1229
+    },
+    "val": {
+        "glioma": 243,
+        "meningioma": 246,
+        "notumor": 300,
+        "pituitary": 263
+    },
+    "test": {
+        "glioma": 244,
+        "meningioma": 248,
+        "notumor": 301,
+        "pituitary": 265
+    }
+}
